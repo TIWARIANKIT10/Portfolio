@@ -1,6 +1,6 @@
 import Navbar from "./Components/Navbar.jsx"
-import Hero from "./Components/hero.jsx"
 import About from "./Components/About.jsx"
+import Hero from "./Components/Hero.jsx"
 import ServiceSection from "./Components/ServiceSection.jsx"
 import MyWork from "./Components/MyWork.jsx"
 import ContactSection from "./Components/Contact.jsx"
